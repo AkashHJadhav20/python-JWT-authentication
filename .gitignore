@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+myenv/
+
+# Environment variables / secrets
+.env
+*.env
+
+# Logs
+*.log
+logs/
+
+# Framework-specific (Flask / FastAPI)
+instance/
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
